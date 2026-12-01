@@ -1,0 +1,4 @@
+Model,ROC-AUC,PR-AUC,Brier Score
+Logistic Regression (balanced),0.8455,0.6517,0.1659
+HistGradientBoosting,0.832,0.6306,0.1424
+Calibrated Logistic Regression,0.8455,0.6519,0.1363
